@@ -1,4 +1,4 @@
-require(Modules.ASR);
+``require(Modules.ASR);
 
 const generateChatId = prefix => prefix + Math.random().toString(36).substring(2, 15);
 
